@@ -1,0 +1,46 @@
+body {
+  margin: 0;
+  padding: 10px;
+  font-family: Arial, Helvetica, sans-serif;
+  min-width: 300px;
+  background-color: #1f2937;
+}
+
+input {
+  width: 100%;
+  padding: 10px;
+  box-sizing: border-box;
+  border: 1px solid #d2e3fc;
+  margin-bottom: 4px;
+  background-color: #273549;
+  color: #d2e3fc;
+}
+
+button {
+  background: #273549;
+  color: #d2e3fc;
+  padding: 10px 20px;
+  border: 1px solid #d2e3fc;
+  font-weight: bold;
+}
+
+#delete-btn {
+  background: #d2e3fc;
+  border: 1px solid #273549;
+  color: #1f2937;
+}
+
+ul {
+  margin-top: 20px;
+  list-style: none;
+  padding-left: 0;
+  color: #d2e3fc;
+}
+
+li {
+  margin-top: 5px;
+}
+
+a {
+  color: #d2e3fc;
+}
